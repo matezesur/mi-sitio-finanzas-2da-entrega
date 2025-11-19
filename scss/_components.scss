@@ -1,0 +1,45 @@
+// components.scss
+.card-service {
+  padding: 18px;
+  border-radius: 8px;
+  background: white;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+.services-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.services-grid .card-service {
+  flex: 1 1 220px;
+}
+
+footer {
+  margin-top: 28px;
+  padding: 20px 0;
+  background: linear-gradient(180deg, rgba(111,66,193,0.06), transparent);
+}
+
+.form-contact {
+  display: grid;
+  gap: 12px;
+}
+
+/* Responsive rules using mixin */
+@include respond-to(tablet) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .foto-circular {
+    width: 220px;
+    height: 220px;
+    margin: 0 auto;
+  }
+}
+@include respond-to(mobile) {
+  .container-custom { padding: 12px; }
+  .services-grid .card-service { flex-basis: 100%; }
+}

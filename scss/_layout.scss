@@ -1,0 +1,40 @@
+// layout.scss
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-stack;
+  margin: 0;
+  background: $accent;
+  color: $text;
+  line-height: 1.5;
+}
+
+.container-custom {
+  max-width: $container-max;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 20px;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(111,66,193,0.12), rgba(246,230,255,0.6));
+  padding: 28px;
+  border-radius: $radius;
+  margin-bottom: 20px;
+}
+
+.foto-circular {
+  width: 320px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid white;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
